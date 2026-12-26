@@ -1,0 +1,12 @@
+[
+  {
+    "price": 120,
+    "sample": 3,
+    "timestamp": 1798243200
+  },
+  {
+    "price": 80,
+    "sample": 0,
+    "timestamp": 1798246800
+  }
+]

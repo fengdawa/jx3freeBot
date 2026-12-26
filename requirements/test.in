@@ -1,0 +1,2 @@
+-r ../jx3_bot/requirements.lock
+pytest>=9,<10

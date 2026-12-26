@@ -1,0 +1,29 @@
+[Unit]
+Description=LuckyLilliaBot 9.2.1 (private runtime)
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+User=llbot
+Group=llbot
+WorkingDirectory=/opt/llbot/9.2.1
+Environment=HOME=/var/lib/llbot
+Environment=LLBOT_WEBUI_HOST=127.0.0.1
+Environment=LLBOT_WEBUI_PORT=3080
+Environment=LD_LIBRARY_PATH=/opt/llbot/runtime/lib/x86_64-linux-gnu:/opt/llbot/runtime/usr/lib/x86_64-linux-gnu
+ExecStart=/opt/llbot/runtime/node24 llbot.js
+Restart=on-failure
+RestartSec=8s
+TimeoutStopSec=25s
+UMask=0077
+LimitCORE=0
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ProtectHome=true
+StandardOutput=null
+StandardError=null
+
+[Install]
+WantedBy=multi-user.target

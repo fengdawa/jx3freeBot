@@ -1,0 +1,30 @@
+# 复制到工作目录的 config.toml 后填写获准的账号。令牌只放在环境变量中。
+[onebot]
+url = "ws://127.0.0.1:3001/"
+token_env = "JX3_ONEBOT_TOKEN"
+instance = "qq-main"
+expected_self_id = "<机器人账号>"
+action_timeout_seconds = 8
+queue_size = 128
+
+[access]
+admin_ids = ["<管理员账号>"]
+allowed_group_ids = []  # 空列表拒绝所有群消息
+private_enabled = true
+# 缺省仅允许管理员私聊。若填此项，以该列表为准，不会授予管理权限。
+# allowed_private_ids = ["<测试账号>"]
+group_require_at = true
+
+[jx3]
+default_server = ""
+query_timeout_seconds = 8
+max_items = 5
+enable_file_logging = true
+enable_events = false
+enable_push = false
+enable_818 = false
+enable_earthquake = false
+enable_fun = false
+enable_macro = false
+enable_builds = false
+enable_price_history = false

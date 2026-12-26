@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>剑三助手 · QQ 访问设置</title>
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <header><div class="bar">
+    <div class="brand"><b>剑</b> 剑三助手</div>
+    <nav><a id="llbot" href="http://127.0.0.1:3080/" target="_blank" rel="noreferrer">LLBot 管理页 ↗</a>
+    <button type="button" id="logout" hidden>退出</button></nav>
+  </div></header>
+  <main>
+    <section id="login">
+      <p class="eyebrow">管理登录</p>
+      <h1>QQ 访问设置</h1>
+      <p>管理机器人账号、私聊权限和可用的 QQ 群。</p>
+      <form id="unlock">
+        <label for="key">剑三助手管理密钥</label>
+        <input type="password" id="key" required maxlength="128" autocomplete="current-password" autofocus>
+        <small>使用启动窗口显示的助手密钥，勿填 QQ 密码或 NTQQ 授权码。</small>
+        <button class="primary" type="submit">进入配置</button>
+      </form>
+    </section>
+    <form id="editor" hidden>
+      <div class="row"><h1>QQ 访问设置</h1><span id="status"></span></div>
+      <p id="hint"></p>
+      <div class="grid">
+        <section>
+          <h2><span>01</span>账号与管理员</h2>
+          <label for="expected_self_id">机器人 QQ 号</label>
+          <input id="expected_self_id" type="text" inputmode="numeric" placeholder="填写 LLBot 登录的 QQ 号" maxlength="20" required>
+          <small>用于核对登录身份。换号时请在 LLBot 重新登录。</small>
+          <label for="admin_ids">管理员 QQ 号</label>
+          <textarea id="admin_ids" rows="3" required placeholder="至少填写一个管理员 QQ 号"></textarea>
+          <small>可管理助手和查看状态。请填写可信任的账号。</small>
+        </section>
+        <section>
+          <h2><span>02</span>私聊权限</h2>
+          <label class="check"><input type="checkbox" id="private_enabled">允许私聊指令</label>
+          <label class="check"><input type="checkbox" id="inherit">仅允许管理员私聊</label>
+          <label for="allowed_private_ids">指定私聊 QQ 号</label>
+          <textarea id="allowed_private_ids" rows="3" placeholder="填写可私聊的 QQ 号"></textarea>
+          <small id="private_help"></small>
+        </section>
+        <section class="wide">
+          <h2><span>03</span>群聊权限</h2>
+          <div class="row"><label for="allowed_group_ids">允许使用的 QQ 群号</label><small id="count"></small></div>
+          <textarea id="allowed_group_ids" rows="3" placeholder="留空将拒绝所有群消息"></textarea>
+          <small>请先将机器人加入这些群。移除群号后，助手将忽略该群的指令。</small>
+          <label class="check"><input type="checkbox" id="group_require_at">群内使用指令前必须先 @机器人</label>
+        </section>
+      </div>
+      <div class="actions"><span>多条号码可用换行、空格或逗号分隔，保存时自动去重。</span>
+      <div><button type="button" id="reset">重新读取</button><button id="save" class="primary" type="submit">保存设置</button></div></div>
+    </form>
+    <output id="note" role="status" aria-live="polite"></output>
+  </main>
+</body>
+</html>

@@ -1,0 +1,61 @@
+{
+  "name": "@jx3tool/llbot-plugin-jx3",
+  "version": "0.3.0",
+  "description": "剑网3资料与资讯查询助手的 LuckyLillia LLBot 插件",
+  "author": "Jx3Tool",
+  "license": "MIT",
+  "type": "module",
+  "main": "./lib/index.js",
+  "types": "./lib/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/index.d.ts",
+      "default": "./lib/index.js"
+    }
+  },
+  "files": [
+    "lib",
+    "python",
+    "python_worker.py",
+    "README.md",
+    "package.json"
+  ],
+  "engines": {
+    "node": ">=22.15"
+  },
+  "keywords": [
+    "luckylillia-plugin",
+    "llbot",
+    "jx3"
+  ],
+  "scripts": {
+    "build": "tsc -p .",
+    "check": "tsc -p . --noEmit",
+    "stage-python": "node scripts/stage-python.mjs",
+    "prepack": "npm run build && npm run stage-python"
+  },
+  "peerDependencies": {
+    "@luckylillia-dev/plugin-sdk": ">=1.3.0 <2"
+  },
+  "devDependencies": {
+    "@luckylillia-dev/plugin-sdk": "1.3.3",
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0"
+  },
+  "llbot": {
+    "title": "剑三助手",
+    "category": "chat",
+    "description": "在 LuckyLillia LLBot 中提供 /jx3 和 /剑三查询指令。",
+    "preview": true,
+    "service": {
+      "required": [
+        "commands",
+        "bots"
+      ],
+      "labels": {
+        "commands": "LLBot 指令服务",
+        "bots": "QQ 账号"
+      }
+    }
+  }
+}

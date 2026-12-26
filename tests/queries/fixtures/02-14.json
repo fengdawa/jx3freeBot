@@ -1,0 +1,14 @@
+{
+  "ID": 344,
+  "Name": "奉天·上品大力丸",
+  "__TabType": "medicine",
+  "CostVigor": 90,
+  "CostStamina": false,
+  "RequireItemType1": 5,
+  "RequireItemIndex1": 30855,
+  "RequireItemCount1": 1,
+  "CreateItemType1": 5,
+  "CreateItemIndex1": 36816,
+  "CreateItemMin1": 2,
+  "CreateItemMax1": 3
+}

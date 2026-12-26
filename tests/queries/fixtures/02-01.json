@@ -1,0 +1,13 @@
+{
+  "code": 200,
+  "data": {
+    "data": [
+      {
+        "Name": "聚义坠",
+        "id": "8_8283",
+        "BindType": 3,
+        "Desc": "<Text>text=\"可以换取五行石。\" font=100 </text>"
+      }
+    ]
+  }
+}

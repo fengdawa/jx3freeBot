@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.log
+
+# Local configuration and runtime data
+/config.toml
+**/web/*.access.json
+**/web.key
+/data/
+/backups/
+/mapping.toml
+.jx3-bot.lock
+
+# Node.js and build output
+llbot_plugin_jx3/node_modules/
+llbot_plugin_jx3/lib/
+llbot_plugin_jx3/python/
+llbot_plugin_jx3/*.tgz
+llbot_plugin_jx3/*.sha256
+dist/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,167 @@
+{
+  "01-01": [
+    "日常",
+    "https://www.jx3api.com/active/calendar?mode=day"
+  ],
+  "01-02": [
+    "活动 披风会",
+    "https://www.jx3api.com/active/celebs?name=%E6%8A%AB%E9%A3%8E%E4%BC%9A"
+  ],
+  "01-03": [
+    "区服 华乾",
+    "https://www.jx3api.com/server/search?server=%E5%8D%8E%E4%B9%BE"
+  ],
+  "01-04": [
+    "开服 长安城",
+    "https://www.jx3api.com/server/status/check?server=%E9%95%BF%E5%AE%89%E5%9F%8E&type=1"
+  ],
+  "01-05": [
+    "负载 长安城",
+    "https://www.jx3api.com/server/status/check?server=%E9%95%BF%E5%AE%89%E5%9F%8E&type=2"
+  ],
+  "01-06": [
+    "版本",
+    "https://www.jx3api.com/server/version/check"
+  ],
+  "01-07": [
+    "维护",
+    "https://www.jx3api.com/news/announce?limit=1"
+  ],
+  "01-08": [
+    "新闻",
+    "https://www.jx3api.com/news/records?limit=1"
+  ],
+  "01-09": [
+    "技改",
+    "https://www.jx3api.com/skill/rework"
+  ],
+  "01-10": [
+    "科举 天策",
+    "https://www.jx3api.com/exam/search?subject=%E5%A4%A9%E7%AD%96&limit=1"
+  ],
+  "01-11": [
+    "小药 花间游",
+    "https://www.jx3api.com/food/list?name=%E8%8A%B1%E9%97%B4%E6%B8%B8"
+  ],
+  "01-12": [
+    "鲜花 长安城",
+    "https://www.jx3api.com/home/flower?server=%E9%95%BF%E5%AE%89%E5%9F%8E"
+  ],
+  "01-13": [
+    "帮战 长安城",
+    "https://www.jx3api.com/battle/records?server=%E9%95%BF%E5%AE%89%E5%9F%8E"
+  ],
+  "01-14": [
+    "统战 长安城",
+    "https://www.jx3api.com/voice/channels?server=%E9%95%BF%E5%AE%89%E5%9F%8E"
+  ],
+  "02-01": [
+    "物品 五行石",
+    "https://node.jx3box.com/api/node/item/search?client=std&keyword=%E4%BA%94%E8%A1%8C%E7%9F%B3&page=1&per=2"
+  ],
+  "02-02": [
+    "精确物品 百脉根",
+    "https://node.jx3box.com/api/node/item_merged/name/%E7%99%BE%E8%84%89%E6%A0%B9?client=std&strict=1&per=2"
+  ],
+  "02-03": [
+    "物品详情 5_17030",
+    "https://node.jx3box.com/api/node/item/5_17030?client=std"
+  ],
+  "02-04": [
+    "成就 三山四海",
+    "https://node.jx3box.com/api/node/achievement/search?client=std&keyword=%E4%B8%89%E5%B1%B1%E5%9B%9B%E6%B5%B7&per=2"
+  ],
+  "02-05": [
+    "奇遇图鉴 1",
+    "https://node.jx3box.com/api/node/serendipities?client=std&page=1&per=2"
+  ],
+  "02-06": [
+    "宠物 阿里",
+    "https://node.jx3box.com/api/node/pets?client=std&Name=%E9%98%BF%E9%87%8C&per=1"
+  ],
+  "02-07": [
+    "任务 1",
+    "https://node.jx3box.com/api/node/quests?client=std&page=1&per=1"
+  ],
+  "02-08": [
+    "声望 万花",
+    "https://node.jx3box.com/api/node/reputations?keyword=%E4%B8%87%E8%8A%B1&per=1"
+  ],
+  "02-11": [
+    "掉落 828",
+    "https://node.jx3box.com/api/node/fb/drop/v2/828?client=std"
+  ],
+  "02-12": [
+    "百战首领 1",
+    "https://node.jx3box.com/api/node/monster/boss?per=2&page=1"
+  ],
+  "02-13": [
+    "配方 大力丸",
+    "https://node.jx3box.com/api/node/manufactures?client=std&name=%E5%A4%A7%E5%8A%9B%E4%B8%B8"
+  ],
+  "02-14": [
+    "配方详情 medicine 344",
+    "https://node.jx3box.com/api/node/manufacture/medicine/344?client=std"
+  ],
+  "02-15": [
+    "商店价 旦火油",
+    "https://node.jx3box.com/api/node/craft/price?client=std&name=%E6%97%A6%E7%81%AB%E6%B2%B9"
+  ],
+  "03-01": [
+    "物品库 百脉根",
+    "https://node.jx3box.com/api/node/v2/item?client=std&$Name=%E7%99%BE%E8%84%89%E6%A0%B9&per=2"
+  ],
+  "03-06": [
+    "地图列表",
+    "https://node.jx3box.com/api/node/v2/map/list?client=std&per=1"
+  ],
+  "03-07": [
+    "外观 白发",
+    "https://node.jx3box.com/api/node/v2/exterior/list?keyword=%E7%99%BD%E5%8F%91&limit=1"
+  ],
+  "05-01": [
+    "循环 shxj",
+    "https://calcd.nicemoe.cn/v1/rotations?spec=shxj"
+  ],
+  "06-01": [
+    "官网维护",
+    "https://jx3.xoyo.com/api.php?op=search_api&action=get_customer_article_list&game=jx3&order=auto&num=2&page=1"
+  ],
+  "06-02": [
+    "官网新闻",
+    "https://jx3.xoyo.com/api.php?op=search_api&action=get_article_list&catid=2458&order_by=inputtime&sort_by=desc&num=2&page=1"
+  ],
+  "06-03": [
+    "官网活动",
+    "https://jx3.xoyo.com/api.php?op=search_api&action=get_article_list&catid=2461&order_by=inputtime&sort_by=desc&num=2&page=1"
+  ],
+  "07-01": [
+    "宏 花间游",
+    "https://cms.jx3box.com/api/cms/posts?type=macro&subtype=%E8%8A%B1%E9%97%B4%E6%B8%B8&client=std&per=1&page=1"
+  ],
+  "07-02": [
+    "公开配装 1",
+    "https://cms.jx3box.com/api/cms/app/pz?client=std&per=1&page=1"
+  ],
+  "07-03": [
+    "历史价 长安城 5_17030",
+    "https://next2.jx3box.com/api/auction/",
+    {
+      "item_id": "5_17030",
+      "server": "长安城",
+      "aggregate_type": "hourly"
+    }
+  ],
+  "P-01": [
+    "成就目录",
+    "https://node.jx3box.com/api/node/achievement/menus?general=0,1,2,3&client=std"
+  ],
+  "P-02": [
+    "成就点数 4605",
+    "https://node.jx3box.com/api/node/v2/achievement/points?client=std"
+  ],
+  "P-03": [
+    "奇遇成就 1",
+    "https://node.jx3box.com/api/node/serendipity/achievements?client=std"
+  ]
+}

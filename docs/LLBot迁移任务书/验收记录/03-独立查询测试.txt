@@ -1,0 +1,94 @@
+jx3_bot 0.2.0 | Windows | Python 3.12.10 | httpx 0.28.1 | pytest 9.2.0
+AstrBot and previous plugin absent. Temporary SQLite and mocked HTTP/OneBot.
+============================= test session starts =============================
+collecting ... collected 69 items
+
+tests/queries/test_group2_client.py::ClientTests::test_bad_requests_never_reach_transport 
+tests/queries/test_group2_client.py::ClientTests::test_bad_requests_never_reach_transport PASSED [  1%]
+tests/queries/test_group2_client.py::ClientTests::test_cache_lifetimes_and_source_snapshot PASSED [  2%]
+tests/queries/test_group2_client.py::ClientTests::test_calendar_cannot_cache_before_reset_data_after_reset PASSED [  4%]
+tests/queries/test_group2_client.py::ClientTests::test_cold_start_and_shutdown PASSED [  5%]
+tests/queries/test_group2_client.py::ClientTests::test_command_budget_shared_across_fallback PASSED [  7%]
+tests/queries/test_group2_client.py::ClientTests::test_cooldown_seconds_date_fallback_and_source_isolation 
+tests/queries/test_group2_client.py::ClientTests::test_cooldown_seconds_date_fallback_and_source_isolation PASSED [  8%]
+tests/queries/test_group2_client.py::ClientTests::test_distinct_errors_and_recovery 
+tests/queries/test_group2_client.py::ClientTests::test_distinct_errors_and_recovery PASSED [ 10%]
+tests/queries/test_group2_client.py::ClientTests::test_feature_gates_before_route_construction_and_random_cache PASSED [ 11%]
+tests/queries/test_group2_client.py::ClientTests::test_inflight_merge_and_cancelled_waiter PASSED [ 13%]
+tests/queries/test_group2_client.py::ClientTests::test_invalidation_during_fetch_cannot_repopulate_old_status PASSED [ 14%]
+tests/queries/test_group2_client.py::ClientTests::test_per_host_concurrency PASSED [ 15%]
+tests/queries/test_group2_client.py::ClientTests::test_status_and_load_have_independent_server_keys PASSED [ 17%]
+tests/queries/test_group2_client.py::ClientTests::test_strict_business_codes_and_envelopes 
+tests/queries/test_group2_client.py::ClientTests::test_strict_business_codes_and_envelopes PASSED [ 18%]
+tests/queries/test_group2_client.py::ClientTests::test_timeout_in_slow_mock_does_not_poison_cache PASSED [ 20%]
+tests/queries/test_group2_client.py::ClientTests::test_user_rate_limit_applies_to_new_outbound_commands PASSED [ 21%]
+tests/queries/test_group2_queries.py::QueryTests::test_cached_search_cannot_extend_cursor_ttl PASSED [ 23%]
+tests/queries/test_group2_queries.py::QueryTests::test_calendar_boundary_in_utc PASSED [ 24%]
+tests/queries/test_group2_queries.py::QueryTests::test_calendar_failure_messages 
+tests/queries/test_group2_queries.py::QueryTests::test_calendar_failure_messages PASSED [ 26%]
+tests/queries/test_group2_queries.py::QueryTests::test_community_contracts_offline_only PASSED [ 27%]
+tests/queries/test_group2_queries.py::QueryTests::test_compendium_limits_and_wrong_map PASSED [ 28%]
+tests/queries/test_group2_queries.py::QueryTests::test_cursor_replacement_and_expiry PASSED [ 30%]
+tests/queries/test_group2_queries.py::QueryTests::test_cursor_scope_and_last_page PASSED [ 31%]
+tests/queries/test_group2_queries.py::QueryTests::test_every_default_route_rejects_broken_envelopes 
+tests/queries/test_group2_queries.py::QueryTests::test_every_default_route_rejects_broken_envelopes PASSED [ 33%]
+tests/queries/test_group2_queries.py::QueryTests::test_fifteen_default_requests 
+tests/queries/test_group2_queries.py::QueryTests::test_fifteen_default_requests PASSED [ 34%]
+tests/queries/test_group2_queries.py::QueryTests::test_independent_community_switches_are_not_a_license 
+tests/queries/test_group2_queries.py::QueryTests::test_independent_community_switches_are_not_a_license PASSED [ 36%]
+tests/queries/test_group2_queries.py::QueryTests::test_invalid_args_are_local 
+tests/queries/test_group2_queries.py::QueryTests::test_invalid_args_are_local PASSED [ 37%]
+tests/queries/test_group2_queries.py::QueryTests::test_invalid_cursor_and_detail_are_not_cached PASSED [ 39%]
+tests/queries/test_group2_queries.py::QueryTests::test_item_description_caches_only_visible_text 
+tests/queries/test_group2_queries.py::QueryTests::test_item_description_caches_only_visible_text PASSED [ 40%]
+tests/queries/test_group2_queries.py::QueryTests::test_keywords_encoded_as_single_values PASSED [ 42%]
+tests/queries/test_group2_queries.py::QueryTests::test_no_match_and_not_a_valid_list_are_different PASSED [ 43%]
+tests/queries/test_group2_queries.py::QueryTests::test_recipe_link_and_identity_checks PASSED [ 44%]
+tests/queries/test_group2_queries.py::QueryTests::test_sanitized_bounded_response PASSED [ 46%]
+tests/queries/test_group3.py::Group3ServerTests::test_alias_status_and_session_precedence_persist PASSED [ 47%]
+tests/queries/test_group3.py::Group3ServerTests::test_dynamic_search_shapes_and_malformed_status_are_safe PASSED [ 49%]
+tests/queries/test_group3.py::Group3ServerTests::test_group_permission_is_enforced PASSED [ 50%]
+tests/queries/test_group3.py::Group3ServerTests::test_personal_and_group_clear_operations_are_idempotent_and_isolated PASSED [ 52%]
+tests/queries/test_group3.py::Group3AchievementTests::test_achievement_search_and_points_keep_zero PASSED [ 53%]
+tests/queries/test_group3.py::Group3AchievementTests::test_many_to_many_relation_deduplicates_pair PASSED [ 55%]
+tests/queries/test_group3.py::Group3AchievementTests::test_rendering_does_not_expose_player_completion_state PASSED [ 56%]
+tests/queries/test_group3.py::Group3CommandTests::test_a3_and_b4_handlers_use_shared_contract PASSED [ 57%]
+tests/queries/test_group3.py::Group3CommandTests::test_dispatcher_rejects_local_errors_and_uses_distinct_status_routes PASSED [ 59%]
+tests/queries/test_independent_bot.py::IndependentQueries::test_help_and_blocked_commands_are_local 
+tests/queries/test_independent_bot.py::IndependentQueries::test_help_and_blocked_commands_are_local PASSED [ 60%]
+tests/queries/test_independent_bot.py::IndependentQueries::test_identical_catalogue_search_does_not_share_cursor PASSED [ 62%]
+tests/queries/test_independent_bot.py::IndependentQueries::test_lifecycle_closes_injected_resources PASSED [ 63%]
+tests/queries/test_independent_bot.py::IndependentQueries::test_mixed_recipe_list_and_direct_overflow_do_not_cache PASSED [ 65%]
+tests/queries/test_independent_bot.py::IndependentQueries::test_news_and_game_data_share_rate_limit_cache_and_status PASSED [ 66%]
+tests/queries/test_independent_bot.py::IndependentQueries::test_open_commands_match_table_and_routes 
+tests/queries/test_independent_bot.py::IndependentQueries::test_open_commands_match_table_and_routes PASSED [ 68%]
+tests/queries/test_independent_bot.py::IndependentQueries::test_permissions_preferences_and_invalid_explicit_server PASSED [ 69%]
+tests/queries/test_independent_bot.py::IndependentQueries::test_q05_fallback_once_and_reuse_official_cache PASSED [ 71%]
+tests/queries/test_independent_bot.py::IndependentQueries::test_q05_rejections_and_local_failures_never_fall_back 
+tests/queries/test_independent_bot.py::IndependentQueries::test_q05_rejections_and_local_failures_never_fall_back PASSED [ 72%]
+tests/queries/test_independent_bot.py::IndependentQueries::test_q05_slow_primary_and_backup_share_one_deadline PASSED [ 73%]
+tests/queries/test_independent_bot.py::IndependentQueries::test_q07_alias_status_and_load_coalesce PASSED [ 75%]
+tests/queries/test_independent_bot.py::IndependentQueries::test_q07_shanghai_day_and_week PASSED [ 76%]
+tests/queries/test_independent_bot.py::IndependentQueries::test_server_lookup_error_does_not_write_or_start_status_request PASSED [ 78%]
+tests/queries/test_independent_bot.py::IndependentQueries::test_switches_alone_cannot_activate_unavailable_features PASSED [ 79%]
+tests/queries/test_t02_acceptance.py::CrossCheck::test_all_community_flag_combinations 
+tests/queries/test_t02_acceptance.py::CrossCheck::test_all_community_flag_combinations PASSED [ 81%]
+tests/queries/test_t02_acceptance.py::CrossCheck::test_business_429_cooldown_and_other_source PASSED [ 82%]
+tests/queries/test_t02_acceptance.py::CrossCheck::test_community_templates_only 
+tests/queries/test_t02_acceptance.py::CrossCheck::test_community_templates_only PASSED [ 84%]
+tests/queries/test_t02_acceptance.py::CrossCheck::test_data_text_attribute_ignored PASSED [ 85%]
+tests/queries/test_t02_acceptance.py::CrossCheck::test_default_commands_against_table_and_postman 
+tests/queries/test_t02_acceptance.py::CrossCheck::test_default_commands_against_table_and_postman PASSED [ 86%]
+tests/queries/test_t02_acceptance.py::CrossCheck::test_game_text_element PASSED [ 88%]
+tests/queries/test_t02_acceptance.py::CrossCheck::test_late_load_after_invalidation_and_failed_refresh PASSED [ 89%]
+tests/queries/test_t02_acceptance.py::CrossCheck::test_late_search_cannot_replace_new_cursor PASSED [ 91%]
+tests/queries/test_t02_acceptance.py::CrossCheck::test_midnight_and_exact_game_day_reset PASSED [ 92%]
+tests/queries/test_t02_acceptance.py::CrossCheck::test_ordinary_script_removed PASSED [ 94%]
+tests/queries/test_t02_acceptance.py::CrossCheck::test_recipe_link_above_id_limit PASSED [ 95%]
+tests/queries/test_t02_acceptance.py::CrossCheck::test_recipe_link_at_id_limit PASSED [ 97%]
+tests/queries/test_t02_acceptance.py::CrossCheck::test_script_text_ignored PASSED [ 98%]
+tests/queries/test_t02_acceptance.py::CrossCheck::test_style_text_ignored PASSED [100%]
+
+=================== 69 passed, 189 subtests passed in 8.69s ===================
+External network attempts: 0
+

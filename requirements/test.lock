@@ -1,0 +1,44 @@
+anyio==4.15.1
+    # via
+    #   -r requirements/../jx3_bot/requirements.lock
+    #   httpx
+certifi==2026.10.23
+    # via
+    #   -r requirements/../jx3_bot/requirements.lock
+    #   httpcore
+    #   httpx
+colorama==0.4.6
+    # via pytest
+h11==0.16.0
+    # via
+    #   -r requirements/../jx3_bot/requirements.lock
+    #   httpcore
+httpcore==1.0.9
+    # via
+    #   -r requirements/../jx3_bot/requirements.lock
+    #   httpx
+httpx==0.28.1
+    # via -r requirements/../jx3_bot/requirements.lock
+idna==3.20
+    # via
+    #   -r requirements/../jx3_bot/requirements.lock
+    #   anyio
+    #   httpx
+iniconfig==2.3.1
+    # via pytest
+packaging==26.3
+    # via pytest
+pluggy==1.7.0
+    # via pytest
+pygments==2.21.1
+    # via pytest
+pytest==9.2.0
+    # via -r requirements/test.in
+typing-extensions==4.16.0
+    # via
+    #   -r requirements/../jx3_bot/requirements.lock
+    #   anyio
+tzdata==2026.6
+    # via -r requirements/../jx3_bot/requirements.lock
+websockets==16.0
+    # via -r requirements/../jx3_bot/requirements.lock

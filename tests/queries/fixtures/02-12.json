@@ -1,0 +1,25 @@
+{
+  "code": 0,
+  "data": [
+    {
+      "dwNpcID": 0,
+      "szName": null
+    },
+    {
+      "dwNpcID": 106771,
+      "szName": "卫栖梧"
+    },
+    {
+      "dwNpcID": 106778,
+      "szName": "卫栖梧"
+    },
+    {
+      "dwNpcID": 106691,
+      "szName": "牡丹"
+    },
+    {
+      "dwNpcID": 100,
+      "szName": "多余条目"
+    }
+  ]
+}
